@@ -1,0 +1,6 @@
+{
+  "name": "DigiKhata Ledger",
+  "description": "A full-stack, responsive digital ledger, cash book, invoice creator, and inventory manager with roles, reports, search, filters, and multi-language support (English and Urdu) for small business shopkeepers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
